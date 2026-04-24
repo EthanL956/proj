@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Sneaker Store</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f8f9fa;
+    }
+
+
+    .navbar {
+      background-color: #111;
+    }
+
+
+    .navbar-brand, .nav-link {
+      color: white !important;
+    }
+
+
+    .hero {
+      background: url('https://via.placeholder.com/1400x500') no-repeat center;
+      background-size: cover;
+      color: white;
+      height: 500px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: bold;
+    }
+
+
+    .product-card img {
+      height: 250px;
+      object-fit: cover;
+    }
+
+
+    footer {
+      background-color: #111;
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+    }
+  </style>
+</head>
+
+
+<body>
+
+
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand" href="#">nike</a>
+    <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#">Men</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Women</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Kids</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Sale</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<section class="hero">
+  <div>
+    <h1>New Arrivals</h1>
+    <p>Step into style with our latest drops</p>
+    <button class="btn btn-light">Shop Now</button>
+  </div>
+</section>
+
+
+<div class="container my-5">
+  <h2 class="text-center mb-4">Featured Products</h2>
+
+
+  <div class="row">
+   
+    <div class="col-md-4">
+      <div class="card product-card">
+        <img src="https://th.bing.com/th/id/OIP.UnYw4UE-aa7Kh6URvqqFewHaEK?w=304&h=180&c=7&r=0&o=7&pid=1.7&rm=3" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">ja 3</h5>
+          <p>$120</p>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="col-md-4">
+      <div class="card product-card">
+        <img src="data:image/webp;base64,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" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">ja 2</h5>
+          <p>$140</p>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="col-md-4">
+      <div class="card product-card">
+        <img src="https://th.bing.com/th/id/OIP.IIJJ6beOM4ho3kudq56L3wHaJQ?w=125&h=180&c=7&r=0&o=7&pid=1.7&rm=3" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">ja 1</h5>
+          <p>$160</p>
+        </div>
+      </div>
+    </div>
+
+
+  </div>
+</div>
+
+
+<footer>
+  <p>© 2026 nike. All rights reserved.</p>
+</footer>
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+
+</body>
+</html>
